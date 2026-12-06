@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human Horizon Range</title>
+<style>
+body{margin:0;background:#0f1220;color:#e8ebf5;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:20px}
+h1{font-size:22px;margin:4px 0 2px}
+.sub{color:#9aa3c0;font-size:13px;margin-bottom:14px}
+.card{background:#171b2e;border-radius:14px;padding:12px;margin-bottom:16px}
+h2{font-size:15px;margin:2px 4px 6px;color:#c9d0ee}
+svg{width:100%;height:auto;display:block}
+.foot{color:#8089a8;font-size:12px;margin:6px 4px}
+</style></head><body><div class="w">
+<h1>Human Horizon Range</h1>
+<div class="sub">Max works because it solves for the range past the human horizon. Below the floor it isn't worth the setup. Past the ceiling, people stop being effective alone.</div>
+
+<div class="card"><h2>1. The band</h2>
+<svg viewBox="0 0 900 430" font-family="inherit">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff" stop-opacity=".12"/><stop offset="1" stop-color="#7c5cff" stop-opacity=".45"/></linearGradient>
+  </defs>
+  <rect x="60" y="30" width="190" height="320" fill="#2a3050" opacity=".35"/>
+  <rect x="250" y="30" width="170" height="320" fill="url(#g)" opacity=".6"/>
+  <rect x="420" y="30" width="440" height="320" fill="#7c5cff" opacity=".28"/>
+  <line x1="60" y1="350" x2="860" y2="350" stroke="#6b7394" stroke-width="2"/>
+  <line x1="60" y1="350" x2="60" y2="30" stroke="#6b7394" stroke-width="2"/>
+  <text x="460" y="395" fill="#9aa3c0" font-size="14" text-anchor="middle">Load on one person: things in mind x people x systems x recurring loops</text>
+  <text x="22" y="190" fill="#9aa3c0" font-size="14" text-anchor="middle" transform="rotate(-90 22 190)">Effectiveness</text>
+  <path d="M60 340 C140 150, 230 70, 300 90 C380 115, 420 250, 520 330 C560 345, 700 348, 860 349" fill="none" stroke="#ff9f43" stroke-width="4"/>
+  <text x="170" y="82" fill="#ff9f43" font-size="14" font-weight="600">Person alone</text>
+  <path d="M250 300 C300 220, 360 150, 430 125 C560 85, 700 78, 860 76" fill="none" stroke="#5ce1b0" stroke-width="4"/>
+  <text x="640" y="62" fill="#5ce1b0" font-size="14" font-weight="600">Person + Max</text>
+  <line x1="250" y1="30" x2="250" y2="350" stroke="#e8ebf5" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="420" y1="30" x2="420" y2="350" stroke="#e8ebf5" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="250" y="22" fill="#e8ebf5" font-size="13" text-anchor="middle" font-weight="700">FLOOR</text>
+  <text x="420" y="22" fill="#e8ebf5" font-size="13" text-anchor="middle" font-weight="700">HUMAN HORIZON</text>
+  <text x="155" y="300" fill="#9aa3c0" font-size="13" text-anchor="middle">Not worth the setup</text>
+  <text x="155" y="318" fill="#9aa3c0" font-size="12" text-anchor="middle">(about 5 things to track)</text>
+  <text x="335" y="300" fill="#d9ccff" font-size="13" text-anchor="middle">Max pays back</text>
+  <text x="335" y="318" fill="#d9ccff" font-size="12" text-anchor="middle">humans cope, barely</text>
+  <text x="640" y="230" fill="#fff" font-size="20" text-anchor="middle" font-weight="700">BEYOND THE HORIZON</text>
+  <text x="640" y="254" fill="#d9ccff" font-size="13" text-anchor="middle">Max's home: always-on, headless, one chat</text>
+  <text x="430" y="150" fill="#cdd3ee" font-size="12">about 4 items in mind</text>
+  <text x="430" y="168" fill="#cdd3ee" font-size="12">about 150 people (Dunbar)</text>
+  <text x="430" y="186" fill="#cdd3ee" font-size="12">2-3 heavy systems (Salesforce, EMR)</text>
+</svg>
+<div class="foot">Built on: Miller, Cowan, Dunbar (ceiling) · Yerkes-Dodson (inverted U) · Ashby (requisite variety) · Licklider, Engelbart (partnership) · Clark &amp; Chalmers, Wegner (trusted external memory). Curves are illustrative, not data.</div>
+</div>
+
+<div class="card"><h2>2. Who adopts first: the first 16% decides the rest</h2>
+<svg viewBox="0 0 900 330" font-family="inherit">
+  <rect x="50" y="170" width="20" height="130" fill="#ff6b9a"/>
+  <rect x="70" y="80" width="108" height="220" fill="#ff9f43"/>
+  <rect x="178" y="130" width="272" height="170" fill="#2f3659"/>
+  <rect x="450" y="130" width="272" height="170" fill="#3a4270"/>
+  <rect x="722" y="200" width="128" height="100" fill="#2a3050"/>
+  <path d="M50 300 C90 280, 110 90, 178 85 C260 70, 330 55, 450 55 C570 55, 650 100, 722 180 C770 250, 820 290, 850 300" fill="none" stroke="#e8ebf5" stroke-width="2" opacity=".5"/>
+  <rect x="172" y="60" width="12" height="240" fill="#0f1220"/>
+  <text x="178" y="48" fill="#ffd36b" font-size="13" text-anchor="middle" font-weight="700">THE CHASM</text>
+  <text x="60" y="318" fill="#ff6b9a" font-size="11" text-anchor="middle">2.5%</text>
+  <text x="124" y="318" fill="#ff9f43" font-size="12" text-anchor="middle">13.5%</text>
+  <text x="314" y="318" fill="#9aa3c0" font-size="12" text-anchor="middle">34% early majority</text>
+  <text x="586" y="318" fill="#9aa3c0" font-size="12" text-anchor="middle">34% late majority</text>
+  <text x="786" y="318" fill="#9aa3c0" font-size="12" text-anchor="middle">16% laggards</text>
+  <text x="124" y="108" fill="#0f1220" font-size="13" text-anchor="middle" font-weight="700">FIRST</text>
+  <text x="124" y="126" fill="#0f1220" font-size="13" text-anchor="middle" font-weight="700">16%</text>
+  <text x="124" y="150" fill="#0f1220" font-size="11" text-anchor="middle">already past</text>
+  <text x="124" y="164" fill="#0f1220" font-size="11" text-anchor="middle">the horizon</text>
+  <text x="314" y="190" fill="#e8ebf5" font-size="13" text-anchor="middle">wait for proof from</text>
+  <text x="314" y="208" fill="#e8ebf5" font-size="13" text-anchor="middle">people like them</text>
+  <text x="586" y="190" fill="#e8ebf5" font-size="13" text-anchor="middle">follow once it is</text>
+  <text x="586" y="208" fill="#e8ebf5" font-size="13" text-anchor="middle">infrastructure, like phone and mail</text>
+  <text x="50" y="30" fill="#c9d0ee" font-size="13">Clinicians · sales on a CRM · founders · students and parents · anyone with recurring waiting loops</text>
+</svg>
+<div class="foot">Rogers (diffusion), Moore (chasm), Granovetter (thresholds), Gourville (9x). Percentages are Rogers' rule of thumb, not a law.</div>
+</div>
+
+<div class="card" style="text-align:center;font-size:15px;line-height:1.5">
+<b>Humans are capped by attention, waking hours and tool fluency.</b><br>
+Always-on removes the hours cap. Headless removes the tool cap. One chat removes the attention cap.
+</div>
+</div></body></html>
